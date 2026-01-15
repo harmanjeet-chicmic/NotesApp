@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NotesApp.API/NotesApp.API.csproj" />
+    <Project Path="src/NotesApp.Application/NotesApp.Application.csproj" />
+    <Project Path="src/NotesApp.Domain/NotesApp.Domain.csproj" />
+    <Project Path="src/NotesApp.Infrastructure/NotesApp.Infrastructure.csproj" />
+    <Project Path="src/NotesApp.Shared/NotesApp.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NotesApp.Application.Tests/NotesApp.Application.Tests.csproj" />
+    <Project Path="tests/NotesApp.Domain.Tests/NotesApp.Domain.Tests.csproj" />
+    <Project Path="tests/NotesApp.Infrastructure.Tests/NotesApp.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
